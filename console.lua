@@ -1,5 +1,5 @@
 
-lua_code = r'''local Players = game:GetService("Players")
+local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
 local LogService = game:GetService("LogService")
